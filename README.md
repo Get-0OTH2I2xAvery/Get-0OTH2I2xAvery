@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⛧ DEVELOPER • CODE ARCHITECT
+#  DEVELOPER • CODE ARCHITECT
 
 ### `Building things that don't exist yet.`
 
